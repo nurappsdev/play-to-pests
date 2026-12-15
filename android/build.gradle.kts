@@ -21,7 +21,6 @@ tasks.register<Delete>("clean") {
 }
 
 // >> GIT_ALL_IN_ONE:startApi
-tasks.register<Exec>("startApi") {
     workingDir = rootProject.projectDir
     val os = org.gradle.internal.os.OperatingSystem.current()
     if (os.isWindows) {
